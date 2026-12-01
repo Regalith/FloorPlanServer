@@ -1,0 +1,28 @@
+{
+  "name": "madison-floorplan-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serves the Madison floor plan to the phone app, and the editor that draws it.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs --dev",
+    "build": "tsc -p editor && vite build",
+    "typecheck": "tsc -p editor",
+    "test": "node --test editor/src/*.test.ts"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.6.3",
+    "vite": "5.4.11"
+  }
+}
